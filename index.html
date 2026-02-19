@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etch-a-Sketch Pro | Dibujo Interactivo</title>
+    <meta
+      name="description"
+      content="Una versión moderna y mejorada del clásico Etch-a-Sketch, creada con HTML, CSS y JavaScript puro."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--Efecto para icono de GitHub-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Etch-a-Sketch <span class="highlight">Pro</span></h1>
+      <p>Desliza el ratón para crear arte digital</p>
+    </header>
+
+    <main>
+      <div class="controls-panel">
+        <div class="setting">
+          <label for="colorPicker">Color de Pincel</label>
+          <input type="color" id="colorPicker" value="#333333" />
+        </div>
+
+        <div class="button-group">
+          <button id="colorBtn" class="active">Color Sólido</button>
+          <button id="rainbowBtn">Arcoíris</button>
+          <button id="eraserBtn">Borrador</button>
+          <button id="clearBtn">Limpiar Lienzo</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="setting">
+          <label for="sizeRange"
+            >Tamaño de Cuadrícula: <span id="sizeValue">16 x 16</span></label
+          >
+          <input type="range" id="sizeRange" min="1" max="64" value="16" />
+        </div>
+        <button id="resizeBtn" class="primary">Aplicar Nuevo Tamaño</button>
+      </div>
+
+      <div id="container-wrapper">
+        <div id="container"></div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Realizado por <strong>milioth</strong></p>
+      <a
+        href="https://github.com/milioth"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="github-link"
+      >
+        <i class="fa-brands fa-github"></i>
+      </a>
+    </footer>
+
+    <script src="javascript.js"></script>
+  </body>
+</html>
